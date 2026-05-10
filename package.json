@@ -1,6 +1,6 @@
 {
   "name": "apex",
-  "description": "A modern monorepo striving to be the best of its kind.",
+  "description": "Full-stack monorepo with a Payload CMS + Next.js backend and an Expo (React Native + Web) frontend.",
   "private": true,
   "version": "1.0.0",
   "license": "ISC",

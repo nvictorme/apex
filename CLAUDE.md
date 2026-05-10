@@ -46,7 +46,7 @@ npm run generate:importmap  # Regenerate Payload admin import map
 npm run dev              # Start Expo (opens QR code / simulator)
 npm run ios              # Run on iOS simulator
 npm run android          # Run on Android emulator
-npm run web              # Run in browser
+npm run web              # Run in browser (expo start --web)
 npm run lint             # Expo lint
 ```
 
@@ -79,11 +79,20 @@ After modifying any collection schema, run `npm run generate:types` from the roo
 - **Expo Router** (v55) file-based routing under `app/`
   - `app/(auth)/login.tsx` — Login screen
   - `app/(app)/index.tsx` — Authenticated home screen
+  - `app/(app)/posts/` — Posts list, detail (`[id]`), and new post screens
+  - `app/(app)/users/` — Users list, detail (`[id]`), and new user screens
 - Tailwind CSS via NativeWind v4 for cross-platform (web + React Native) styles
 - Import alias `@/*` maps to repo root of the frontend app; configured via Babel `module-resolver`
 - `components/ui/` — Gluestack UI v3 components; `components/custom/` — app-specific components
 - `hooks/`, `lib/`, `constants/` — utilities and shared values
+- **State management**: Zustand stores in `stores/` with `expo-secure-store` persistence
+  - `authStore.ts` — authenticated user and hydration state
+  - `postsStore.ts` — posts cache and actions
+  - `usersStore.ts` — users cache and actions
+  - `storage.ts` — Zustand storage adapter for `expo-secure-store`
+- **Data fetching**: `@tanstack/react-query` for server state
 - Animations via `@legendapp/motion`; accessible primitives via `react-aria` + `react-stately`
+- Drawer navigation via `@react-navigation/drawer`; variant utilities via `tailwind-variants`
 
 ### Testing
 

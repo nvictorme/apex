@@ -8,8 +8,10 @@ A full-stack monorepo with a Payload CMS backend and a React Native + Web fronte
 |---|---|
 | Backend | Next.js 16, Payload CMS 3, PostgreSQL |
 | Frontend | Expo 55, React Native 0.82, Expo Router |
-| Styling | NativeWind v4 (Tailwind CSS for RN) |
-| UI | Gluestack UI v3, react-aria / react-stately |
+| Styling | NativeWind v4 (Tailwind CSS for RN), tailwind-variants |
+| UI | Gluestack UI v3, react-aria / react-stately, @react-navigation/drawer |
+| State | Zustand (persisted via expo-secure-store) |
+| Data fetching | TanStack Query v5 |
 | Shared API | `ky` REST client, `expo-secure-store` JWT storage |
 | Testing | Vitest (integration), Playwright (e2e) |
 
@@ -108,4 +110,8 @@ EXPO_PUBLIC_API_URL=http://localhost:3000/api
 - File-based routing via Expo Router under `apps/frontend/app/`
   - `(auth)/login.tsx` — unauthenticated login screen
   - `(app)/index.tsx` — authenticated home screen
+  - `(app)/posts/` — posts list, detail, and create screens
+  - `(app)/users/` — users list, detail, and create screens
+- **State management**: Zustand stores in `stores/` persisted via `expo-secure-store`
+- **Data fetching**: TanStack Query for server state synchronization
 - Auth state is managed in `packages/api`; JWT persisted via `expo-secure-store`

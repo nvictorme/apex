@@ -9,11 +9,15 @@
     "ky": "^1.2.0"
   },
   "peerDependencies": {
+    "@tanstack/react-query": ">=5.0.0",
     "expo-secure-store": "*",
+    "react": ">=18.0.0",
     "react-native": "*"
   },
   "peerDependenciesMeta": {
+    "@tanstack/react-query": { "optional": true },
     "expo-secure-store": { "optional": true },
+    "react": { "optional": true },
     "react-native": { "optional": true }
   }
 }

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "payload": {
+      "source": "payloadcms/payload",
+      "sourceType": "github",
+      "skillPath": "tools/claude-plugin/skills/payload/SKILL.md",
+      "computedHash": "4f5ed7b0cf0618df5edcba3a31884d7f0adb867748ff48ea4557a30604211778"
+    }
+  }
+}
